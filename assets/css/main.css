@@ -979,7 +979,7 @@ a:hover {
   line-height: normal;
 }
 
-/* Forces a line break after every 6th badge on desktop, independent of
+/* Forces a line break at fixed points (5 / 5 / 3) on desktop, independent of
    how many items happen to fit in max-width. Disabled at narrower
    breakpoints so those fall back to natural wrapping. */
 #header #badges li.badge-row-break {
