@@ -172,8 +172,10 @@ html {
   box-sizing: inherit;
 }
 
+/* Teal (the #bg colour at 90% brightness) instead of white, so any
+   area a mobile browser shows behind its toolbar matches the page. */
 body {
-  background: #fff;
+  background: #1dafb6;
   overflow: hidden;
 }
 
@@ -297,7 +299,10 @@ a:hover {
   -webkit-animation: wrapper 3s forwards;
   -ms-animation: wrapper 3s forwards;
   animation: wrapper 3s forwards;
+  /* 100lvh = the full screen height including the area behind mobile
+     browser toolbars (iOS Safari draws page content under its toolbar). */
   height: 100%;
+  height: 100lvh;
   left: 0;
   opacity: 0;
   position: fixed;
@@ -325,6 +330,7 @@ a:hover {
   background: #20c2ca url("images/pringles.webp") bottom left;
   background-repeat: repeat-x;
   height: 100%;
+  height: 100lvh;
   left: 0;
   opacity: 1;
   position: fixed;
@@ -455,6 +461,7 @@ a:hover {
   background-repeat: repeat, no-repeat;
   background-size: auto, cover;
   height: 100%;
+  height: 100lvh;
   left: 0;
   opacity: 0;
   position: fixed;
@@ -477,6 +484,8 @@ a:hover {
   bottom: 0;
   content: "";
   height: 6em;
+  /* Extend under the toolbar so the fade still ends behind the footer text. */
+  height: calc(6em + 100lvh - 100dvh);
   left: 0;
   pointer-events: none;
   position: absolute;
@@ -492,7 +501,10 @@ a:hover {
   display: flex;
   flex-direction: column;
   align-items: center;
+  /* The scrolling content stays within the visible area (100dvh) so the
+     footer is never hidden behind a mobile toolbar. */
   height: 100%;
+  height: 100dvh;
   left: 0;
   overflow-x: hidden;
   overflow-y: auto;
