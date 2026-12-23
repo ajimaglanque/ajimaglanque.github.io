@@ -98,8 +98,9 @@
 			}, 100);
 		});
 
-	// Clear transitioning state on unload/hide.
-		$window.on('unload pagehide', function() {
+	// Clear transitioning state on hide. (`unload` is deprecated and blocked
+	// by Chrome's permissions policy, which logs a console error.)
+		$window.on('pagehide', function() {
 			window.setTimeout(function() {
 				$('.is-transitioning').removeClass('is-transitioning');
 			}, 250);
@@ -141,8 +142,12 @@
 			// Link.
 				if ($link.length > 0) {
 
+					// The full-tile overlay link has no text of its own, so it
+					// gets the title's text as its accessible name, and Tab
+					// skips it since the title link is already focusable.
 					$x = $link.clone()
 						.text('')
+						.attr({ 'aria-label': $link.text().trim(), tabindex: '-1' })
 						.addClass('primary')
 						.appendTo($this);
 

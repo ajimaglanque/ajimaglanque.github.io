@@ -10,23 +10,43 @@
 
 -->
 
-<html>
+<html lang="en">
   <head>
     <title>aji | ROBIE</title>
 
     <meta charset="utf-8" />
 
+    <meta name="description" content="ROBIE: an online banking mobile app built by aji." />
+
+    <link rel="canonical" href="https://ajimaglanque.github.io/portfolio/robie" />
+
     <meta
       name="viewport"
-      content="width=device-width, initial-scale=1, user-scalable=no"
+      content="width=device-width, initial-scale=1"
     />
 
+    <link
+      rel="preload"
+      href="assets/fonts/source-sans-pro-300-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="assets/css/main.css" />
+    <link rel="icon" type="image/png" href="images/favicon-48.png" />
+    <!-- Font Awesome only draws below-the-fold icons, so it loads without
+         blocking the first paint. -->
+    <link
+      rel="stylesheet"
+      href="assets/css/fontawesome-subset.css"
+      media="print"
+      onload="this.media='all'"
+    />
     <link rel="stylesheet" href="assets/css/splide.min.css" />
 
     <noscript
       ><link rel="stylesheet" href="assets/css/noscript.css"
-    /></noscript>
+    /><link rel="stylesheet" href="assets/css/fontawesome-subset.css" /></noscript>
   </head>
 
   <body class="is-preload">
@@ -81,55 +101,55 @@
             </header>
 
             <!--span class="image main"><img src="images/pic11.jpg" alt="" /></span-->
-            <div class="splide" aria-label="">
+            <div class="splide splide--3up" aria-label="ROBIE screenshots">
               <div class="splide__track">
-                <ul class="splide__list">
-                  <li class="splide__slide">
+                <div class="splide__list">
+                  <div class="splide__slide">
                     <span class="image main"
-                      ><img src="images/robie01.png" alt=""
+                      ><img width="272" height="482" src="images/robie01.webp" alt="ROBIE screenshot 1"
                     /></span>
-                  </li>
-                  <li class="splide__slide">
+                  </div>
+                  <div class="splide__slide">
                     <span class="image main"
-                      ><img src="images/robie02.png" alt=""
+                      ><img width="270" height="484" loading="lazy" decoding="async" src="images/robie02.webp" alt="ROBIE screenshot 2"
                     /></span>
-                  </li>
-                  <li class="splide__slide">
+                  </div>
+                  <div class="splide__slide">
                     <span class="image main"
-                      ><img src="images/robie03.png" alt=""
+                      ><img width="272" height="484" loading="lazy" decoding="async" src="images/robie03.webp" alt="ROBIE screenshot 3"
                     /></span>
-                  </li>
-                  <li class="splide__slide">
+                  </div>
+                  <div class="splide__slide">
                     <span class="image main"
-                      ><img src="images/robie04.png" alt=""
+                      ><img width="270" height="480" loading="lazy" decoding="async" src="images/robie04.webp" alt="ROBIE screenshot 4"
                     /></span>
-                  </li>
-                  <li class="splide__slide">
+                  </div>
+                  <div class="splide__slide">
                     <span class="image main"
-                      ><img src="images/robie05.png" alt=""
+                      ><img width="228" height="406" loading="lazy" decoding="async" src="images/robie05.webp" alt="ROBIE screenshot 5"
                     /></span>
-                  </li>
-                  <li class="splide__slide">
+                  </div>
+                  <div class="splide__slide">
                     <span class="image main"
-                      ><img src="images/robie06.png" alt=""
+                      ><img width="228" height="406" loading="lazy" decoding="async" src="images/robie06.webp" alt="ROBIE screenshot 6"
                     /></span>
-                  </li>
-                  <li class="splide__slide">
+                  </div>
+                  <div class="splide__slide">
                     <span class="image main"
-                      ><img src="images/robie07.png" alt=""
+                      ><img width="216" height="388" loading="lazy" decoding="async" src="images/robie07.webp" alt="ROBIE screenshot 7"
                     /></span>
-                  </li>
-                  <li class="splide__slide">
+                  </div>
+                  <div class="splide__slide">
                     <span class="image main"
-                      ><img src="images/robie08.png" alt=""
+                      ><img width="270" height="482" loading="lazy" decoding="async" src="images/robie08.webp" alt="ROBIE screenshot 8"
                     /></span>
-                  </li>
-                  <li class="splide__slide">
+                  </div>
+                  <div class="splide__slide">
                     <span class="image main"
-                      ><img src="images/robie09.png" alt=""
+                      ><img width="274" height="484" loading="lazy" decoding="async" src="images/robie09.webp" alt="ROBIE screenshot 9"
                     /></span>
-                  </li>
-                </ul>
+                  </div>
+                </div>
               </div>
             </div>
 
@@ -148,7 +168,7 @@
               heavily based on React and JavaScript.
             </p>
 
-            <h3>Technologies Used</h3>
+            <h2 class="as-h3">Technologies Used</h2>
 
             <ul class="icons">
               <li>
@@ -287,21 +307,21 @@
 
     <!-- Scripts -->
 
-    <script src="assets/js/jquery.min.js"></script>
+    <script defer src="assets/js/jquery.min.js"></script>
 
-    <script src="assets/js/jquery.scrolly.min.js"></script>
+    <script defer src="assets/js/jquery.scrolly.min.js"></script>
 
-    <script src="assets/js/jquery.scrollex.min.js"></script>
+    <script defer src="assets/js/jquery.scrollex.min.js"></script>
 
-    <script src="assets/js/browser.min.js"></script>
+    <script defer src="assets/js/browser.min.js"></script>
 
-    <script src="assets/js/breakpoints.min.js"></script>
+    <script defer src="assets/js/breakpoints.min.js"></script>
 
-    <script src="assets/js/util.js"></script>
+    <script defer src="assets/js/util.js"></script>
 
-    <script src="assets/js/main.js"></script>
+    <script defer src="assets/js/main.js"></script>
 
-    <script src="assets/js/splide.min.js"></script>
+    <script defer src="assets/js/splide.min.js"></script>
 
     <script>
       document.addEventListener("DOMContentLoaded", function () {

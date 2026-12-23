@@ -1,0 +1,15 @@
+/* Font Awesome Free (subset: only the 9 icons this site uses).
+   Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License. https://fontawesome.com
+   Rebuilt with fontTools; add an icon by adding it to the subset and its
+   content rule below. */
+@font-face { font-family: "Font Awesome 5 Brands"; font-style: normal; font-weight: 400; font-display: block; src: url("../webfonts/fa-brands-400-subset.woff2") format("woff2"); }
+@font-face { font-family: "Font Awesome 5 Free"; font-style: normal; font-weight: 900; font-display: block; src: url("../webfonts/fa-solid-900-subset.woff2") format("woff2"); }
+.fa-briefcase:before { content: "\f0b1"; }
+.fa-facebook-f:before { content: "\f39e"; }
+.fa-file-download:before { content: "\f56d"; }
+.fa-github:before { content: "\f09b"; }
+.fa-instagram:before { content: "\f16d"; }
+.fa-linkedin:before { content: "\f08c"; }
+.fa-soundcloud:before { content: "\f1be"; }
+.fa-twitter:before { content: "\f099"; }
+.fa-youtube:before { content: "\f167"; }

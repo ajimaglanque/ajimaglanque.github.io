@@ -10,22 +10,42 @@
 
 -->
 
-<html>
+<html lang="en">
   <head>
     <title>aji | about</title>
 
     <meta charset="utf-8" />
 
+    <meta name="description" content="About aji: education, volunteer and work experience, skills and references." />
+
+    <link rel="canonical" href="https://ajimaglanque.github.io/portfolio/about" />
+
     <meta
       name="viewport"
-      content="width=device-width, initial-scale=1, user-scalable=no"
+      content="width=device-width, initial-scale=1"
     />
 
+    <link
+      rel="preload"
+      href="assets/fonts/source-sans-pro-300-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="assets/css/main.css" />
+    <link rel="icon" type="image/png" href="images/favicon-48.png" />
+    <!-- Font Awesome only draws below-the-fold icons, so it loads without
+         blocking the first paint. -->
+    <link
+      rel="stylesheet"
+      href="assets/css/fontawesome-subset.css"
+      media="print"
+      onload="this.media='all'"
+    />
 
     <noscript
       ><link rel="stylesheet" href="assets/css/noscript.css"
-    /></noscript>
+    /><link rel="stylesheet" href="assets/css/fontawesome-subset.css" /></noscript>
   </head>
 
   <body class="is-preload">
@@ -76,7 +96,7 @@
       <section id="banner" class="style2">
         <div class="inner">
           <span class="image">
-            <img src="images/bg.jpg" alt="" />
+            <img width="1440" height="767" src="images/bg.webp" alt="" />
           </span>
 
           <header class="major">
@@ -484,12 +504,12 @@
 
             <div class="row gtr-200">
               <div class="col-6 col-12-medium">
-                <h4>
+                <h3 class="as-h4">
                   CODING | Front End Developer with decent Back End Skills
-                </h4>
+                </h3>
                 <p>
                   <span class="image left"
-                    ><img src="images/code.png" alt="" /></span
+                    ><img width="900" height="900" loading="lazy" decoding="async" src="images/code.webp" alt="" /></span
                   >I first appreciated coding in senior high school at my
                   Computer Science subject. I mostly have experience in ReactJS
                   in web development and React Native in mobile app development,
@@ -514,13 +534,13 @@
 
                 <hr class="major" />
 
-                <h4>
+                <h3 class="as-h4">
                   TECH SUPPORT | Server Configuration, Web App Deployment,
                   Troubleshooting
-                </h4>
+                </h3>
                 <p>
                   <span class="image right"
-                    ><img src="images/tech supp.png" alt="" /></span
+                    ><img width="900" height="900" loading="lazy" decoding="async" src="images/tech-supp.webp" alt="" /></span
                   >Personal projects and freelance work opportunities enabled me
                   to learn so much about web hosting and site configuration. I
                   have decent knowledge about website and domain setup, Node.js
@@ -546,13 +566,13 @@
                 <hr class="major" />
               </div>
               <div class="col-6 col-12-medium">
-                <h4>
+                <h3 class="as-h4">
                   LIVE PRODUCTION | All-around Tech Support for Online and
                   Offline Events
-                </h4>
+                </h3>
                 <p>
                   <span class="image left"
-                    ><img src="images/live prod.png" alt="" /></span
+                    ><img width="900" height="900" loading="lazy" decoding="async" src="images/live-prod.webp" alt="" /></span
                   >Before the pandemic made everything online, being part of the
                   technical and media production team of different ministries
                   trained me to be capable of operating various applications
@@ -567,10 +587,10 @@
                 </ul>
                 <hr class="major" />
 
-                <h4>DESIGN | Photo and Video Editing, Publication Layouting</h4>
+                <h3 class="as-h4">DESIGN | Photo and Video Editing, Publication Layouting</h3>
                 <p>
                   <span class="image right"
-                    ><img src="images/design.png" alt="" /></span
+                    ><img width="900" height="900" loading="lazy" decoding="async" src="images/design.webp" alt="" /></span
                   >Various school projects and church ministry needs pushed me
                   to learn creative and graphic design in the Photoshop and the
                   Publisher apps, as well as video editing in Vegas Pro.
@@ -853,18 +873,18 @@
 
     <!-- Scripts -->
 
-    <script src="assets/js/jquery.min.js"></script>
+    <script defer src="assets/js/jquery.min.js"></script>
 
-    <script src="assets/js/jquery.scrolly.min.js"></script>
+    <script defer src="assets/js/jquery.scrolly.min.js"></script>
 
-    <script src="assets/js/jquery.scrollex.min.js"></script>
+    <script defer src="assets/js/jquery.scrollex.min.js"></script>
 
-    <script src="assets/js/browser.min.js"></script>
+    <script defer src="assets/js/browser.min.js"></script>
 
-    <script src="assets/js/breakpoints.min.js"></script>
+    <script defer src="assets/js/breakpoints.min.js"></script>
 
-    <script src="assets/js/util.js"></script>
+    <script defer src="assets/js/util.js"></script>
 
-    <script src="assets/js/main.js"></script>
+    <script defer src="assets/js/main.js"></script>
   </body>
 </html>

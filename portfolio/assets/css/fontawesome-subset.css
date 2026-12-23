@@ -1,0 +1,39 @@
+/* Font Awesome Free (subset: only the 24 icons this site uses).
+   Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License. https://fontawesome.com
+   Rebuilt with fontTools; add an icon by adding it to the subset and its
+   content rule below. */
+@font-face { font-family: "Font Awesome 6 Brands"; font-style: normal; font-weight: 400; font-display: block; src: url("../webfonts/fa-brands-400-subset.woff2") format("woff2"); }
+@font-face { font-family: "Font Awesome 6 Free"; font-style: normal; font-weight: 900; font-display: block; src: url("../webfonts/fa-solid-900-subset.woff2") format("woff2"); }
+.fa-github:before { content: "\f09b"; }
+.fa-youtube:before { content: "\f167"; }
+.fa-twitter:before { content: "\f099"; }
+.fa-soundcloud:before { content: "\f1be"; }
+.fa-linkedin:before { content: "\f08c"; }
+.fa-instagram:before { content: "\f16d"; }
+.fa-facebook-f:before { content: "\f39e"; }
+.fa-phone:before { content: "\f095"; }
+.fa-js:before { content: "\f3b8"; }
+.fa-home:before { content: "\f015"; }
+.fa-envelope:before { content: "\f0e0"; }
+.fa-circle-chevron-right:before { content: "\f138"; }
+.fa-arrow-left:before { content: "\f060"; }
+.fa-html5:before { content: "\f13b"; }
+.fa-css3:before { content: "\f13c"; }
+.fa-bootstrap:before { content: "\f836"; }
+.fa-react:before { content: "\f41b"; }
+.fa-npm:before { content: "\f3d4"; }
+.fa-node-js:before { content: "\f3d3"; }
+.fa-ubuntu:before { content: "\f7df"; }
+.fa-sourcetree:before { content: "\f7d3"; }
+.fa-php:before { content: "\f457"; }
+.fa-git:before { content: "\f1d3"; }
+.fa-cpanel:before { content: "\f388"; }
+
+/* icomoon: custom icons for tools Font Awesome doesn't have (jQuery, Next.js, ...). */
+@font-face {font-family:'icomoon';src:url('../webfonts/icomoon.eot?ivk6wp');src:url('../webfonts/icomoon.eot?ivk6wp#iefix') format('embedded-opentype'),url('../webfonts/icomoon.ttf?ivk6wp') format('truetype'),url('../webfonts/icomoon.woff?ivk6wp') format('woff'),url('../webfonts/icomoon.svg?ivk6wp#icomoon') format('svg');font-weight:normal;font-style:normal;font-display: block;}
+.icon-g-sheets:before{content:"\e903";}
+.icon-g-apps-script:before{content:"\e90b";color:#263238;}
+.icon-next-js:before{content:"\e901";}
+.icon-jquery:before{content:"\e90c";}
+.icon-direct-admin:before{content:"\e902";}
+.icon-axios:before{content:"\e900";}

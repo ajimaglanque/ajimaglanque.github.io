@@ -4,39 +4,58 @@
 	html5up.net | @ajlkn
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="en">
   <head>
     <title>aji | portfolio</title>
     <meta charset="utf-8" />
     <meta
       name="viewport"
-      content="width=device-width, initial-scale=1, user-scalable=no"
+      content="width=device-width, initial-scale=1"
     />
 
-    <meta name="description" content="hi, i'm aji!" />
-    <meta property="og:url" content="https://portfolio.ajiporter.apps.dj/" />
+    <meta name="description" content="aji's portfolio: web and mobile projects, plus a digital CV." />
+
+    <link rel="canonical" href="https://ajimaglanque.github.io/portfolio/" />
+    <meta property="og:url" content="https://ajimaglanque.github.io/portfolio/" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="aji's portfolio" />
     <meta property="og:description" content="hi, i'm aji!" />
     <meta
       property="og:image"
-      content="https://portfolio.ajiporter.apps.dj/images/folio.png"
+      content="https://ajimaglanque.github.io/portfolio/images/folio.jpg"
     />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta property="twitter:domain" content="portfolio.ajiporter.apps.dj" />
-    <meta property="twitter:url" content="hi, i'm aji!" />
+    <meta property="twitter:domain" content="ajimaglanque.github.io" />
+    <meta property="twitter:url" content="https://ajimaglanque.github.io/portfolio/" />
     <meta name="twitter:title" content="aji's portfolio" />
     <meta name="twitter:description" content="hi, i'm aji!" />
     <meta
       name="twitter:image"
-      content="https://portfolio.ajiporter.apps.dj/images/preview_image.png"
+      content="https://ajimaglanque.github.io/portfolio/images/folio.jpg"
     />
 
+    <link
+      rel="preload"
+      href="assets/fonts/source-sans-pro-300-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="assets/css/main.css" />
-    <link rel="icon" href="favicon.ico?v=1" />
+    <!-- Font Awesome only draws below-the-fold icons, so it loads without
+         blocking the first paint. -->
+    <link
+      rel="stylesheet"
+      href="assets/css/fontawesome-subset.css"
+      media="print"
+      onload="this.media='all'"
+    />
+    <link rel="icon" type="image/png" href="images/favicon-48.png" />
     <noscript
       ><link rel="stylesheet" href="assets/css/noscript.css"
-    /></noscript>
+    /><link rel="stylesheet" href="assets/css/fontawesome-subset.css" /></noscript>
   </head>
   <body class="is-preload">
     <!-- Wrapper -->
@@ -93,59 +112,59 @@
         <section id="one" class="tiles">
           <article>
             <span class="image">
-              <img src="images/robie.png" alt="ROBIE" />
+              <img width="268" height="479" src="images/robie.webp" alt="ROBIE" />
             </span>
             <header class="major">
-              <h3><a href="robie" class="link">ROBIE</a></h3>
+              <h2><a href="robie" class="link">ROBIE</a></h2>
               <p>Online banking mobile app</p>
             </header>
           </article>
           <article>
             <span class="image">
-              <img src="images/dqp.png" alt="DPSM QA Portal" />
+              <img width="682" height="384" loading="lazy" decoding="async" src="images/dqp.webp" alt="DPSM QA Portal" />
             </span>
             <header class="major">
-              <h3><a href="dpsm-qa-portal" class="link">DPSM QA Portal</a></h3>
+              <h2><a href="dpsm-qa-portal" class="link">DPSM QA Portal</a></h2>
               <p>Performance evaluation system</p>
             </header>
           </article>
           <article>
             <span class="image">
-              <img src="images/aph.png" alt="Awana PH Website" />
+              <img width="1016" height="546" loading="lazy" decoding="async" src="images/aph.webp" alt="Awana PH Website" />
             </span>
             <header class="major">
-              <h3>
+              <h2>
                 <a href="awana-ph-website" class="link"
                   >Awana Philippines Website</a
                 >
-              </h3>
+              </h2>
               <p>Non-profit company's static website</p>
             </header>
           </article>
           <article>
             <span class="image">
-              <img src="images/yxm.png" alt="Yswell x Mikah" />
+              <img width="682" height="384" loading="lazy" decoding="async" src="images/yxm.webp" alt="Yswell x Mikah" />
             </span>
             <header class="major">
-              <h3><a href="yswell-mikah" class="link">Yswell x Mikah</a></h3>
+              <h2><a href="yswell-mikah" class="link">Yswell x Mikah</a></h2>
               <p>Online wedding invitation</p>
             </header>
           </article>
           <article>
             <span class="image">
-              <img src="images/dw.png" alt="Wishlist" />
+              <img width="682" height="384" loading="lazy" decoding="async" src="images/dw.webp" alt="Wishlist" />
             </span>
             <header class="major">
-              <h3><a href="wishlist" class="link">Wishlist</a></h3>
+              <h2><a href="wishlist" class="link">Wishlist</a></h2>
               <p>Digital wishlist</p>
             </header>
           </article>
           <article>
             <span class="image">
-              <img src="images/agila.png" alt="~sgmaglanque @ Agila" />
+              <img width="682" height="384" loading="lazy" decoding="async" src="images/agila.webp" alt="~sgmaglanque @ Agila" />
             </span>
             <header class="major">
-              <h3><a href="agila" class="link">~sgmaglanque @ Agila</a></h3>
+              <h2><a href="agila" class="link">~sgmaglanque @ Agila</a></h2>
               <p>Personal student webspace</p>
             </header>
           </article>
@@ -171,7 +190,6 @@
               <li>
                 <a
                   href="https://drive.google.com/file/d/1ygMsLcX_oduciuHE8O-Zh_0jlNY6DJLB/"
-                  alt="https://drive.google.com/file/d/1WHUn7fMQKiekTCfhDHM8yXkEG4H_NvLS/"
                   target="_blank"
                   class="button next"
                   >CV / Resume</a
@@ -307,12 +325,12 @@
     </div>
 
     <!-- Scripts -->
-    <script src="assets/js/jquery.min.js"></script>
-    <script src="assets/js/jquery.scrolly.min.js"></script>
-    <script src="assets/js/jquery.scrollex.min.js"></script>
-    <script src="assets/js/browser.min.js"></script>
-    <script src="assets/js/breakpoints.min.js"></script>
-    <script src="assets/js/util.js"></script>
-    <script src="assets/js/main.js"></script>
+    <script defer src="assets/js/jquery.min.js"></script>
+    <script defer src="assets/js/jquery.scrolly.min.js"></script>
+    <script defer src="assets/js/jquery.scrollex.min.js"></script>
+    <script defer src="assets/js/browser.min.js"></script>
+    <script defer src="assets/js/breakpoints.min.js"></script>
+    <script defer src="assets/js/util.js"></script>
+    <script defer src="assets/js/main.js"></script>
   </body>
 </html>

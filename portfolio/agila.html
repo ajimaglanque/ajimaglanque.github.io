@@ -10,22 +10,42 @@
 
 -->
 
-<html>
+<html lang="en">
   <head>
     <title>aji | ~sgmaglanque @ Agila</title>
 
     <meta charset="utf-8" />
 
+    <meta name="description" content="~sgmaglanque @ Agila: aji's personal student webspace." />
+
+    <link rel="canonical" href="https://ajimaglanque.github.io/portfolio/agila" />
+
     <meta
       name="viewport"
-      content="width=device-width, initial-scale=1, user-scalable=no"
+      content="width=device-width, initial-scale=1"
     />
 
+    <link
+      rel="preload"
+      href="assets/fonts/source-sans-pro-300-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="assets/css/main.css" />
+    <link rel="icon" type="image/png" href="images/favicon-48.png" />
+    <!-- Font Awesome only draws below-the-fold icons, so it loads without
+         blocking the first paint. -->
+    <link
+      rel="stylesheet"
+      href="assets/css/fontawesome-subset.css"
+      media="print"
+      onload="this.media='all'"
+    />
 
     <noscript
       ><link rel="stylesheet" href="assets/css/noscript.css"
-    /></noscript>
+    /><link rel="stylesheet" href="assets/css/fontawesome-subset.css" /></noscript>
   </head>
 
   <body class="is-preload">
@@ -80,7 +100,7 @@
             </header>
 
             <span class="image main"
-              ><img src="images/agila01.png" alt=""
+              ><img width="1440" height="775" src="images/agila01.webp" alt=""
             /></span>
 
             <p>
@@ -104,7 +124,7 @@
               down, so I made a copy of it here.
             </p>
 
-            <h3>Technologies Used</h3>
+            <h2 class="as-h3">Technologies Used</h2>
 
             <ul class="icons">
               <li>
@@ -160,7 +180,7 @@
               </li>
               <li>
                 <a
-                  href="https://ajiporter.apps.dj/agila"
+                  href="https://ajimaglanque.github.io/agila"
                   target="_blank"
                   class="button small primary icon solid fa-circle-chevron-right"
                   >Back up copy</a
@@ -367,18 +387,18 @@
 
     <!-- Scripts -->
 
-    <script src="assets/js/jquery.min.js"></script>
+    <script defer src="assets/js/jquery.min.js"></script>
 
-    <script src="assets/js/jquery.scrolly.min.js"></script>
+    <script defer src="assets/js/jquery.scrolly.min.js"></script>
 
-    <script src="assets/js/jquery.scrollex.min.js"></script>
+    <script defer src="assets/js/jquery.scrollex.min.js"></script>
 
-    <script src="assets/js/browser.min.js"></script>
+    <script defer src="assets/js/browser.min.js"></script>
 
-    <script src="assets/js/breakpoints.min.js"></script>
+    <script defer src="assets/js/breakpoints.min.js"></script>
 
-    <script src="assets/js/util.js"></script>
+    <script defer src="assets/js/util.js"></script>
 
-    <script src="assets/js/main.js"></script>
+    <script defer src="assets/js/main.js"></script>
   </body>
 </html>
