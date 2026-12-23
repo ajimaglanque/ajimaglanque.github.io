@@ -1,5 +1,28 @@
-@import url("https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,900&display=swap");
-@import url("fontawesome-all.min.css");
+/* Self-hosted Source Sans Pro (latin subset, weights 300 and 900), preloaded
+   from index.html. This replaces the Google Fonts @import, which loaded only
+   after this file and blocked rendering. Font Awesome is linked from
+   index.html without blocking, since its icons are only in the hidden view. */
+@font-face {
+  font-family: "Source Sans Pro";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("../fonts/source-sans-pro-300-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Source Sans Pro";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("../fonts/source-sans-pro-900-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
 
 /*
 	Aerial by HTML5 UP
@@ -294,17 +317,17 @@ a:hover {
   }
 }
 
+/* The wrapper, overlay and header used to fade in one after another (3s,
+   then +1.5s, then +2.25s, starting only after window.onload). That kept the
+   page blank for ~3s and was most of PageSpeed's LCP and Speed Index time, so
+   they are now visible from the first frame. */
 #wrapper {
-  -moz-animation: wrapper 3s forwards;
-  -webkit-animation: wrapper 3s forwards;
-  -ms-animation: wrapper 3s forwards;
-  animation: wrapper 3s forwards;
   /* 100lvh = the full screen height including the area behind mobile
      browser toolbars (iOS Safari draws page content under its toolbar). */
   height: 100%;
   height: 100lvh;
   left: 0;
-  opacity: 0;
+  opacity: 1;
   position: fixed;
   top: 0;
   width: 100%;
@@ -327,7 +350,10 @@ a:hover {
   transform: translate3d(0, 0, 0);
   /* Set your background with this */
 
-  background: #20c2ca url("images/pringles.webp") bottom left;
+  /* The 90% brightness is baked into pringles-dim.webp (and #1dafb6 is #20c2ca
+     at 90%). A CSS filter on this very wide, animated layer forced a costly
+     repaint on phones, which PageSpeed reported as seconds of blocking time. */
+  background: #1dafb6 url("images/pringles-dim.webp") bottom left;
   background-repeat: repeat-x;
   height: 100%;
   height: 100lvh;
@@ -335,7 +361,6 @@ a:hover {
   opacity: 1;
   position: fixed;
   top: 0;
-  filter: brightness(90%);
 }
 
 @-moz-keyframes bg {
@@ -450,11 +475,6 @@ a:hover {
 }
 
 #overlay {
-  -moz-animation: overlay 1.5s 1.5s forwards;
-  -webkit-animation: overlay 1.5s 1.5s forwards;
-  -ms-animation: overlay 1.5s 1.5s forwards;
-  animation: overlay 1.5s 1.5s forwards;
-  background-attachment: fixed, fixed;
   background-image: url("images/overlay-pattern.webp"),
     url("images/overlay.svg");
   background-position: top left, center center;
@@ -463,7 +483,7 @@ a:hover {
   height: 100%;
   height: 100lvh;
   left: 0;
-  opacity: 0;
+  opacity: 1;
   position: fixed;
   top: 0;
   width: 100%;
@@ -747,10 +767,6 @@ a:hover {
 }
 
 #header {
-  -moz-animation: header 1s 2.25s forwards;
-  -webkit-animation: header 1s 2.25s forwards;
-  -ms-animation: header 1s 2.25s forwards;
-  animation: header 1s 2.25s forwards;
   -moz-backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
   -ms-backface-visibility: hidden;
@@ -763,7 +779,7 @@ a:hover {
   display: block;
   flex-shrink: 0;
   margin: auto 0;
-  opacity: 0;
+  opacity: 1;
   padding-top: 2em;
   position: relative;
   text-align: center;
@@ -1333,6 +1349,8 @@ a:hover {
   }
 
   #bg {
+    /* Smaller copy for phones: the tile is only 300-412px wide here. */
+    background-image: url("images/pringles-dim-sm.webp");
     background-size: 300px auto;
     width: 900px;
   }

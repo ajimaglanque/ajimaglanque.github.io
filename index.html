@@ -29,10 +29,42 @@
       content="https://ajiporter.apps.dj/preview_image.png"
     />
 
-    <link rel="stylesheet" href="assets/css/main.css?v=7" />
-    <link rel="icon" href="assets/css/images/favicon.ico?v=1" />
+    <link
+      rel="preload"
+      href="assets/fonts/source-sans-pro-300-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="assets/fonts/source-sans-pro-900-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <!-- The pizza background is the page's largest paint; fetch it right away
+         instead of after main.css is parsed. -->
+    <link
+      rel="preload"
+      href="assets/css/images/pringles-dim.webp"
+      as="image"
+      fetchpriority="high"
+      media="(min-width: 737px)"
+    />
+    <link
+      rel="preload"
+      href="assets/css/images/pringles-dim-sm.webp"
+      as="image"
+      fetchpriority="high"
+      media="(max-width: 736px)"
+    />
+    <link rel="stylesheet" href="assets/css/main.css?v=8" />
+    <link rel="icon" type="image/png" href="assets/css/images/favicon-48.png" />
     <noscript
-      ><link rel="stylesheet" href="assets/css/noscript.css"
+      ><link rel="stylesheet" href="assets/css/noscript.css" /><link
+        rel="stylesheet"
+        href="assets/css/fontawesome-all.min.css"
     /></noscript>
   </head>
   <body class="is-preload">
@@ -44,7 +76,9 @@
         <header id="header">
           <img
             class="dp"
-            src="assets/css/images/dp-2026.jpeg"
+            src="assets/css/images/dp-2026.webp"
+            width="250"
+            height="250"
             alt="aji"
             role="button"
             tabindex="0"
@@ -62,9 +96,12 @@
                   target="_blank"
                   title="Professional Cloud Architect Certification"
                   ><img
-                    src="https://images.credly.com/images/71c579e0-51fd-4247-b493-d2fa8167157a/image.png"
+                    src="assets/css/images/badges/professional-cloud-architect-certification.webp"
+                    width="240"
+                    height="240"
+                    decoding="async"
+                    fetchpriority="low"
                     alt="Professional Cloud Architect Certification"
-                    loading="lazy"
                 /></a>
               </li>
               <li>
@@ -73,9 +110,12 @@
                   target="_blank"
                   title="Associate Data Practitioner Certification"
                   ><img
-                    src="https://images.credly.com/images/3e3f6d8b-b37e-4a3d-93d0-6f2bafa5f03c/blob"
+                    src="assets/css/images/badges/associate-data-practitioner-certification.webp"
+                    width="240"
+                    height="240"
+                    decoding="async"
+                    fetchpriority="low"
                     alt="Associate Data Practitioner Certification"
-                    loading="lazy"
                 /></a>
               </li>
               <li>
@@ -84,9 +124,12 @@
                   target="_blank"
                   title="Generative AI Leader Certification"
                   ><img
-                    src="https://images.credly.com/images/ec23e41a-0f32-4a98-9c00-28925621b281/blob"
+                    src="assets/css/images/badges/generative-ai-leader-certification.webp"
+                    width="240"
+                    height="240"
+                    decoding="async"
+                    fetchpriority="low"
                     alt="Generative AI Leader Certification"
-                    loading="lazy"
                 /></a>
               </li>
               <li>
@@ -95,9 +138,12 @@
                   target="_blank"
                   title="Cloud Digital Leader Certification"
                   ><img
-                    src="https://images.credly.com/images/44994cda-b5b0-44cb-9a6d-d29b57163073/image.png"
+                    src="assets/css/images/badges/cloud-digital-leader-certification.webp"
+                    width="240"
+                    height="240"
+                    decoding="async"
+                    fetchpriority="low"
                     alt="Cloud Digital Leader Certification"
-                    loading="lazy"
                 /></a>
               </li>
               <li>
@@ -106,9 +152,12 @@
                   target="_blank"
                   title="Google Maps Platform Technical Fundamentals Credential"
                   ><img
-                    src="assets/css/images/badges/google-maps-platform.png"
+                    src="assets/css/images/badges/google-maps-platform-technical-fundamentals-credential.webp"
+                    width="240"
+                    height="240"
+                    decoding="async"
+                    fetchpriority="low"
                     alt="Google Maps Platform Technical Fundamentals Credential"
-                    loading="lazy"
                 /></a>
               </li>
               <li class="badge-row-break" aria-hidden="true"></li>
@@ -118,9 +167,12 @@
                   target="_blank"
                   title="Certified Partner Specialist: Gemini Deployment"
                   ><img
-                    src="https://images.credly.com/images/44bd72a6-e2dd-41f6-aa47-01e904f6fc3b/blob"
+                    src="assets/css/images/badges/certified-partner-specialist-gemini-deployment.webp"
+                    width="240"
+                    height="240"
+                    decoding="async"
+                    fetchpriority="low"
                     alt="Certified Partner Specialist: Gemini Deployment"
-                    loading="lazy"
                 /></a>
               </li>
               <li>
@@ -129,9 +181,12 @@
                   target="_blank"
                   title="AWS Certified Cloud Practitioner"
                   ><img
-                    src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png"
+                    src="assets/css/images/badges/aws-certified-cloud-practitioner.webp"
+                    width="240"
+                    height="240"
+                    decoding="async"
+                    fetchpriority="low"
                     alt="AWS Certified Cloud Practitioner"
-                    loading="lazy"
                 /></a>
               </li>
               <li>
@@ -140,9 +195,12 @@
                   target="_blank"
                   title="AWS Cloud Quest: Cloud Practitioner - Training Badge"
                   ><img
-                    src="https://images.credly.com/images/30816e43-2550-4e1c-be22-3f03c5573bb9/blob"
+                    src="assets/css/images/badges/aws-cloud-quest-cloud-practitioner-training-badge.webp"
+                    width="240"
+                    height="240"
+                    decoding="async"
+                    fetchpriority="low"
                     alt="AWS Cloud Quest: Cloud Practitioner - Training Badge"
-                    loading="lazy"
                 /></a>
               </li>
               <li>
@@ -151,9 +209,12 @@
                   target="_blank"
                   title="AWS Partner: Technical Accredited - Training Badge"
                   ><img
-                    src="https://images.credly.com/images/8f006312-3154-45bf-a845-4a043641e83c/blob"
+                    src="assets/css/images/badges/aws-partner-technical-accredited-training-badge.webp"
+                    width="240"
+                    height="240"
+                    decoding="async"
+                    fetchpriority="low"
                     alt="AWS Partner: Technical Accredited - Training Badge"
-                    loading="lazy"
                 /></a>
               </li>
               <li>
@@ -162,9 +223,12 @@
                   target="_blank"
                   title="AWS Partner: Sales Accredited - Training Badge"
                   ><img
-                    src="https://images.credly.com/images/46ea4542-72a8-46a1-8d68-b72c4ca50820/blob"
+                    src="assets/css/images/badges/aws-partner-sales-accredited-training-badge.webp"
+                    width="240"
+                    height="240"
+                    decoding="async"
+                    fetchpriority="low"
                     alt="AWS Partner: Sales Accredited - Training Badge"
-                    loading="lazy"
                 /></a>
               </li>
               <li class="badge-row-break" aria-hidden="true"></li>
@@ -174,9 +238,12 @@
                   target="_blank"
                   title="Cloud Technical Series: Agentic AI Edition with Google Cloud"
                   ><img
-                    src="https://images.credly.com/images/34089a8c-272a-437f-853a-0e27c58538fa/blob"
+                    src="assets/css/images/badges/cloud-technical-series-agentic-ai-edition-with-google-cloud.webp"
+                    width="240"
+                    height="240"
+                    decoding="async"
+                    fetchpriority="low"
                     alt="Cloud Technical Series: Agentic AI Edition with Google Cloud"
-                    loading="lazy"
                 /></a>
               </li>
               <li>
@@ -185,9 +252,12 @@
                   target="_blank"
                   title="Labs: OnAir June '26 - Create Agents with AI in CX Agent Studio"
                   ><img
-                    src="assets/css/images/badges/onair-cx-agent-studio.png"
+                    src="assets/css/images/badges/labs-onair-june-26-create-agents-with-ai-in-cx-agent-studio.webp"
+                    width="240"
+                    height="240"
+                    decoding="async"
+                    fetchpriority="low"
                     alt="Labs: OnAir June '26 - Create Agents with AI in CX Agent Studio"
-                    loading="lazy"
                 /></a>
               </li>
               <li>
@@ -196,9 +266,12 @@
                   target="_blank"
                   title="Labs: OnAir June '26 - Evaluate ADK agent performance using the Agent Platform Generative AI Evaluation Service"
                   ><img
-                    src="assets/css/images/badges/onair-adk-eval.png"
+                    src="assets/css/images/badges/labs-onair-june-26-evaluate-adk-agent-performance-using-the-.webp"
+                    width="240"
+                    height="240"
+                    decoding="async"
+                    fetchpriority="low"
                     alt="Labs: OnAir June '26 - Evaluate ADK agent performance using the Agent Platform Generative AI Evaluation Service"
-                    loading="lazy"
                 /></a>
               </li>
               <li>
@@ -207,9 +280,12 @@
                   target="_blank"
                   title="Cloud Technical Series: ADK Builder's Badge"
                   ><img
-                    src="https://images.credly.com/images/872f83f2-357f-4877-b8e3-52adf19b8ea7/blob"
+                    src="assets/css/images/badges/cloud-technical-series-adk-builder-s-badge.webp"
+                    width="240"
+                    height="240"
+                    decoding="async"
+                    fetchpriority="low"
                     alt="Cloud Technical Series: ADK Builder's Badge"
-                    loading="lazy"
                 /></a>
               </li>
             </ul>
@@ -313,6 +389,13 @@
     <script>
       window.onload = function () {
         document.body.classList.remove("is-preload");
+        // Font Awesome is only used by the social-links view behind the
+        // photo toggle, so it loads after the page instead of competing
+        // with the first paint.
+        var fa = document.createElement("link");
+        fa.rel = "stylesheet";
+        fa.href = "assets/css/fontawesome-all.min.css";
+        document.head.appendChild(fa);
       };
       (function () {
         var dp = document.querySelector(".dp");
