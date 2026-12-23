@@ -26,6 +26,9 @@ jobs:
           # - .htpasswd: cPanel's password-protection folder. The host hides
           #   .ht* paths over FTP, so trying to sync or delete it fails with
           #   "550 Can't change directory".
+          # - awana/private_html: was a cPanel symlink to ./public_html. The
+          #   action recorded it as a folder that never existed on the host,
+          #   so deleting it fails with the same 550 error.
           # - awana/wp, awana/sp: server-side installs that were removed from
           #   the repo; excluded so a deploy never deletes them on the host.
           exclude: |
@@ -36,5 +39,7 @@ jobs:
             **/.htpasswd/**
             **/.DS_Store
             **/.sass-cache/**
+            awana/private_html
+            awana/private_html/**
             awana/wp/**
             awana/sp/**
