@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Get latest code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Sync files via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
@@ -20,3 +20,21 @@ jobs:
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           server-dir: public_html/
+          # Excluded paths are skipped for both upload and delete.
+          # - The first three are the action's defaults (setting `exclude`
+          #   replaces them, so they're repeated here).
+          # - .htpasswd: cPanel's password-protection folder. The host hides
+          #   .ht* paths over FTP, so trying to sync or delete it fails with
+          #   "550 Can't change directory".
+          # - awana/wp, awana/sp: server-side installs that were removed from
+          #   the repo; excluded so a deploy never deletes them on the host.
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/node_modules/**
+            **/.htpasswd
+            **/.htpasswd/**
+            **/.DS_Store
+            **/.sass-cache/**
+            awana/wp/**
+            awana/sp/**
