@@ -716,7 +716,7 @@ a:focus-visible,
   line-height: normal;
 }
 
-/* Forces a line break at fixed points (5 / 5 / 4) on desktop, independent of
+/* Forces a line break at fixed points (5 / 6 / 4) on desktop, independent of
    how many items happen to fit in max-width. Disabled at narrower
    breakpoints so those fall back to natural wrapping. */
 #header #badges li.badge-row-break {
@@ -1074,7 +1074,7 @@ a:focus-visible,
     font-size: 1em;
   }
 
-  /* Four per row (4 + 4 + 4) from here down. */
+  /* Four per row from here down (natural wrapping). */
   #header #badges ul {
     max-width: 22em;
     column-gap: 0.75em;
