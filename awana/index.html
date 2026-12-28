@@ -1,9 +1,6 @@
 
 <!DOCTYPE html>
-<!--[if lt IE 7]>      <html lang="en" class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
-<!--[if IE 7]>         <html lang="en" class="no-js lt-ie9 lt-ie8"> <![endif]-->
-<!--[if IE 8]>         <html lang="en" class="no-js lt-ie9"> <![endif]-->
-<!--[if gt IE 8]><!--> <html lang="en" class="no-js"> <!--<![endif]-->
+<html lang="en" class="no-js">
 	<head>
 	<meta charset="utf-8">
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -45,151 +42,14 @@
 	<!-- Place favicon.ico and apple-touch-icon.png in the root directory -->
 	<link rel="icon" type="image/png" href="logo.png">
 
-	<link href='https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,300,600,400italic,700' rel='stylesheet' type='text/css'>
 	
-	<!-- Animate.css -->
-	<link rel="stylesheet" href="css/animate.css">
-	<!-- Icomoon Icon Fonts-->
-	<link rel="stylesheet" href="css/icomoon.css">
-	<!-- Simple Line Icons -->
-	<link rel="stylesheet" href="css/simple-line-icons.css">
-	<!-- Magnific Popup -->
-	<link rel="stylesheet" href="css/magnific-popup.css">
-	<!-- Bootstrap  -->
-	<link rel="stylesheet" href="css/bootstrap.css">
-
-	<!-- 
-	Default Theme Style 
-	You can change the style.css (default color purple) to one of these styles
-	
-	1. pink.css
-	2. blue.css
-	3. turquoise.css
-	4. orange.css
-	5. lightblue.css
-	6. brown.css
-	7. green.css
-
-	-->
-	<link rel="stylesheet" href="css/style.css">
-
-	<!-- Styleswitcher ( This style is for demo purposes only, you may delete this anytime. ) -->
-	<link rel="stylesheet" id="theme-switch" href="css/style.css">
-	<!-- End demo purposes only -->
+	<link rel="stylesheet" href="css/site.min.css" />
 
 
-	<style>
-	/* For demo purpose only */
-	
-	/* For Demo Purposes Only ( You can delete this anytime :-) */
-	#colour-variations {
-		padding: 10px;
-		-webkit-transition: 0.5s;
-	  	-o-transition: 0.5s;
-	  	transition: 0.5s;
-		width: 140px;
-		position: fixed;
-		left: 0;
-		top: 100px;
-		z-index: 999999;
-		background: #fff;
-		/*border-radius: 4px;*/
-		border-top-right-radius: 4px;
-		border-bottom-right-radius: 4px;
-		-webkit-box-shadow: 0 0 9px 0 rgba(0,0,0,.1);
-		-moz-box-shadow: 0 0 9px 0 rgba(0,0,0,.1);
-		-ms-box-shadow: 0 0 9px 0 rgba(0,0,0,.1);
-		box-shadow: 0 0 9px 0 rgba(0,0,0,.1);
-	}
-	#colour-variations.sleep {
-		margin-left: -140px;
-	}
-	#colour-variations h3 {
-		text-align: center;;
-		font-size: 11px;
-		letter-spacing: 2px;
-		text-transform: uppercase;
-		color: #777;
-		margin: 0 0 10px 0;
-		padding: 0;;
-	}
-	#colour-variations ul,
-	#colour-variations ul li {
-		padding: 0;
-		margin: 0;
-	}
-	#colour-variations li {
-		list-style: none;
-		display: block;
-		margin-bottom: 5px!important;
-		float: left;
-		width: 100%;
-	}
-	#colour-variations li a {
-		width: 100%;
-		position: relative;
-		display: block;
-		overflow: hidden;
-		-webkit-border-radius: 4px;
-		-moz-border-radius: 4px;
-		-ms-border-radius: 4px;
-		border-radius: 4px;
-		-webkit-transition: 0.4s;
-		-o-transition: 0.4s;
-		transition: 0.4s;
-	}
-	#colour-variations li a:hover {
-	  	opacity: .9;
-	}
-	#colour-variations li a > span {
-		width: 33.33%;
-		height: 20px;
-		float: left;
-		display: -moz-inline-stack;
-		display: inline-block;
-		zoom: 1;
-		*display: inline;
-	}
-	
-
-	.option-toggle {
-		position: absolute;
-		right: 0;
-		top: 0;
-		margin-top: 5px;
-		margin-right: -30px;
-		width: 30px;
-		height: 30px;
-		background: #f64662;
-		text-align: center;
-		border-top-right-radius: 4px;
-		border-bottom-right-radius: 4px;
-		color: #fff;
-		cursor: pointer;
-		-webkit-box-shadow: 0 0 9px 0 rgba(0,0,0,.1);
-		-moz-box-shadow: 0 0 9px 0 rgba(0,0,0,.1);
-		-ms-box-shadow: 0 0 9px 0 rgba(0,0,0,.1);
-		box-shadow: 0 0 9px 0 rgba(0,0,0,.1);
-	}
-	.option-toggle i {
-		top: 2px;
-		position: relative;
-	}
-	.option-toggle:hover, .option-toggle:focus, .option-toggle:active {
-		color:  #fff;
-		text-decoration: none;
-		outline: none;
-	}
-	</style>
-	<!-- End demo purposes only -->
 
 
-	<!-- Modernizr JS -->
-	<script src="js/modernizr-2.6.2.min.js"></script>
-	<!-- FOR IE9 below -->
-	<!--[if lt IE 9]>
-	<script src="js/respond.min.js"></script>
-	<![endif]-->
+	<!-- Swaps no-js for js so .js-scoped entrance animations apply (was Modernizr). -->
+	<script>document.documentElement.className=document.documentElement.className.replace(/\bno-js\b/,"js")</script>
 
 	<!-- Darker shades of the template colours so text meets the 4.5:1
 	     contrast minimum on white (the sticky header and the footer). -->
@@ -303,7 +163,7 @@
 			<div class="row row-bottom-padded-sm">
 				<div class="col-md-4 col-sm-6 col-xxs-12">
 					<a href="images/puggles.png" class="fh5co-project-item image-popup to-animate">
-						<img src="images/puggles.png" alt="Image" class="img-responsive">
+						<img src="images/puggles.png" alt="Image" class="img-responsive" width="321" height="321" loading="lazy" decoding="async">
 						<div class="fh5co-text">
 						<h2>Puggles</h2>
 						<span>Branding</span>
@@ -312,7 +172,7 @@
 				</div>
 				<div class="col-md-4 col-sm-6 col-xxs-12">
 					<a href="images/cubbies.png" class="fh5co-project-item image-popup to-animate">
-						<img src="images/cubbies.png" alt="Image" class="img-responsive">
+						<img src="images/cubbies.png" alt="Image" class="img-responsive" width="321" height="321" loading="lazy" decoding="async">
 						<div class="fh5co-text">
 						<h2>Cubbies</h2>
 						<span>Web</span>
@@ -324,7 +184,7 @@
 
 				<div class="col-md-4 col-sm-6 col-xxs-12">
 					<a href="images/sparks.png" class="fh5co-project-item image-popup to-animate">
-						<img src="images/sparks.png" alt="Image" class="img-responsive">
+						<img src="images/sparks.png" alt="Image" class="img-responsive" width="321" height="321" loading="lazy" decoding="async">
 						<div class="fh5co-text">
 						<h2>Sparks</h2>
 						<span>Web</span>
@@ -333,7 +193,7 @@
 				</div>
 				<div class="col-md-4 col-sm-6 col-xxs-12">
 					<a href="images/flamestorch.png" class="fh5co-project-item image-popup to-animate">
-						<img src="images/flamestorch.png" alt="Image" class="img-responsive">
+						<img src="images/flamestorch.png" alt="Image" class="img-responsive" width="321" height="321" loading="lazy" decoding="async">
 						<div class="fh5co-text">
 						<h2>Flame and Torch</h2>
 						<span>UI/UX</span>
@@ -345,7 +205,7 @@
 
 				<div class="col-md-4 col-sm-6 col-xxs-12">
 					<a href="images/t&t.png" class="fh5co-project-item image-popup to-animate">
-						<img src="images/t&t.png" alt="Image" class="img-responsive">
+						<img src="images/t&t.png" alt="Image" class="img-responsive" width="321" height="321" loading="lazy" decoding="async">
 						<div class="fh5co-text">
 						<h2>Truth and Training</h2>
 						<span>Photography</span>
@@ -354,7 +214,7 @@
 				</div>
 				<div class="col-md-4 col-sm-6 col-xxs-12">
 					<a href="images/truthseekers.png" class="fh5co-project-item image-popup to-animate">
-						<img src="images/truthseekers.png" alt="Image" class="img-responsive">
+						<img src="images/truthseekers.png" alt="Image" class="img-responsive" width="321" height="321" loading="lazy" decoding="async">
 						<div class="fh5co-text">
 						<h2>TruthSeekers</h2>
 						<span>Illustration</span>
@@ -366,7 +226,7 @@
 
 				<div class="col-md-4 col-sm-6 col-xxs-12">
 					<a href="images/lgs.webp" class="fh5co-project-item image-popup to-animate">
-						<img src="images/lgs.webp" alt="Image" class="img-responsive">
+						<img src="images/lgs.webp" alt="Image" class="img-responsive" width="500" height="500" loading="lazy" decoding="async">
 						<div class="fh5co-text">
 						<h2>Living God's Story</h2>
 						<span>Web</span>
@@ -375,7 +235,7 @@
 				</div>
 				<!-- <div class="col-md-4 col-sm-6 col-xxs-12">
 					<a href="images/work_8.jpg" class="fh5co-project-item image-popup to-animate">
-						<img src="images/work_8.jpg" alt="Image" class="img-responsive">
+						<img src="images/work_8.jpg" alt="Image" class="img-responsive" width="470" height="330" loading="lazy" decoding="async">
 						<div class="fh5co-text">
 						<h2>Project 4</h2>
 						<span>Sketch</span>
@@ -387,7 +247,7 @@
 
 				<div class="col-md-4 col-sm-6 col-xxs-12">
 					<a href="images/work_1.jpg" class="fh5co-project-item image-popup to-animate">
-						<img src="images/work_1.jpg" alt="Image" class="img-responsive">
+						<img src="images/work_1.jpg" alt="Image" class="img-responsive" width="470" height="330" loading="lazy" decoding="async">
 						<div class="fh5co-text">
 						<h2>Project 2</h2>
 						<span>Illustration</span>
@@ -397,7 +257,7 @@
 			</div>
 			<!-- <div class="row">
 				<div class="col-md-12 text-center to-animate">
-					<p>* Demo images from <a href="http://plmd.me/" target="_blank">plmd.me</a></p>
+					<p>* Demo images from <a href="https://plmd.me/" target="_blank">plmd.me</a></p>
 				</div>
 			</div> -->
 		</div>
@@ -422,9 +282,9 @@
 							<p>&ldquo;Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.&rdquo;</p>
 						</blockquote>
 						<div class="author to-animate">
-							<figure><img src="images/person1.jpg" alt="Person"></figure>
+							<figure><img src="images/person1.jpg" alt="Person" width="60" height="60" loading="lazy" decoding="async"></figure>
 							<p>
-							Jean Doe, CEO <a href="http://freehtml5.co/" target="_blank">FREEHTML5.co</a> <span class="subtext">Creative Director</span>
+							Jean Doe, CEO <a href="https://freehtml5.co/" target="_blank">FREEHTML5.co</a> <span class="subtext">Creative Director</span>
 							</p>
 						</div>
 					</div>
@@ -435,9 +295,9 @@
 							<p>&ldquo;Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean. Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.&rdquo;</p>
 						</blockquote>
 						<div class="author to-animate">
-							<figure><img src="images/person2.jpg" alt="Person"></figure>
+							<figure><img src="images/person2.jpg" alt="Person" width="60" height="60" loading="lazy" decoding="async"></figure>
 							<p>
-							John Doe, Senior UI <a href="http://freehtml5.co/" target="_blank">FREEHTML5.co</a> <span class="subtext">Creative Director</span>
+							John Doe, Senior UI <a href="https://freehtml5.co/" target="_blank">FREEHTML5.co</a> <span class="subtext">Creative Director</span>
 							</p>
 						</div>
 					</div>
@@ -449,9 +309,9 @@
 							<p>&ldquo;Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. &rdquo;</p>
 						</blockquote>
 						<div class="author to-animate">
-							<figure><img src="images/person3.jpg" alt="Person"></figure>
+							<figure><img src="images/person3.jpg" alt="Person" width="60" height="60" loading="lazy" decoding="async"></figure>
 							<p>
-							Chris Nash, Director <a href="http://freehtml5.co/" target="_blank">FREEHTML5.co</a> <span class="subtext">Creative Director</span>
+							Chris Nash, Director <a href="https://freehtml5.co/" target="_blank">FREEHTML5.co</a> <span class="subtext">Creative Director</span>
 							</p>
 						</div>
 					</div>
@@ -519,7 +379,7 @@
 			<div class="row">
 				<div class="col-md-4">
 					<div class="fh5co-person text-center to-animate">
-						<figure><img src="images/person1.jpg" alt="Image"></figure>
+						<figure><img src="images/person1.jpg" alt="Image" width="120" height="120" loading="lazy" decoding="async"></figure>
 						<h3>Jean Smith</h3>
 						<span class="fh5co-position">Web Designer</span>
 						<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts</p>
@@ -532,7 +392,7 @@
 				</div>
 				<div class="col-md-4">
 					<div class="fh5co-person text-center to-animate">
-						<figure><img src="images/person2.jpg" alt="Image"></figure>
+						<figure><img src="images/person2.jpg" alt="Image" width="120" height="120" loading="lazy" decoding="async"></figure>
 						<h3>Rob Smith</h3>
 						<span class="fh5co-position">Web Developer</span>
 						<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts</p>
@@ -545,7 +405,7 @@
 				</div>
 				<div class="col-md-4">
 					<div class="fh5co-person text-center to-animate">
-						<figure><img src="images/person3.jpg" alt="Image"></figure>
+						<figure><img src="images/person3.jpg" alt="Image" width="120" height="120" loading="lazy" decoding="async"></figure>
 						<h3>Larry Ben</h3>
 						<span class="fh5co-position">Web Designer</span>
 						<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts</p>
@@ -623,7 +483,7 @@
 						</li>
 						<li><i class="icon-phone"></i> (123) 465-6789</li>
 						<li><i class="icon-envelope"></i>info@freehtml5.co</li>
-						<li><i class="icon-globe"></i> <a href="http://freehtml5.co/" target="_blank">freehtml5.co</a></li>
+						<li><i class="icon-globe"></i> <a href="https://freehtml5.co/" target="_blank">freehtml5.co</a></li>
 					</ul>
 				</div>
 
@@ -669,7 +529,7 @@
 		<div class="container">
 			<div class="">
 				<div class="col-md-12 text-center">
-					<p>&copy; Elate Free HTML5. All Rights Reserved. <br>Created by <a href="http://freehtml5.co/" target="_blank">FREEHTML5.co</a> Images: <a href="http://pexels.com/" target="_blank">Pexels</a>, <a href="http://plmd.me/" target="_blank">plmd.me</a></p>
+					<p>&copy; Elate Free HTML5. All Rights Reserved. <br>Created by <a href="https://freehtml5.co/" target="_blank">FREEHTML5.co</a> Images: <a href="https://pexels.com/" target="_blank">Pexels</a>, <a href="https://plmd.me/" target="_blank">plmd.me</a></p>
 					
 				</div>
 			</div>
@@ -687,42 +547,6 @@
 	
 	
 	<!-- For demo purposes Only ( You may delete this anytime :-) -->
-	<!-- <div id="colour-variations">
-		<a class="option-toggle" aria-label="Colour theme options"><i class="icon-gear"></i></a>
-		<h3>Preset Colors</h3>
-		<ul>
-			<li>
-				<a href="javascript: void(0);" data-theme="style" aria-label="Blue theme">
-					<span style="background: #3f95ea;"></span>
-					<span style="background: #52d3aa;"></span>
-					<span style="background: #f2f2f2;"></span>
-				</a>
-			</li>
-			<li>
-				<a href="javascript: void(0);" data-theme="style2" aria-label="Teal theme">
-					<span style="background: #329998;"></span>
-					<span style="background: #6cc99c;"></span>
-					<span style="background: #f2f2f2;"></span>
-				</a>
-			</li>
-			<li>
-				<a href="javascript: void(0);" data-theme="style3" aria-label="Plum theme">
-					<span style="background: #9f466e;"></span>
-					<span style="background: #c24d67;"></span>
-					<span style="background: #f2f2f2;"></span>
-				</a>
-			</li>
-			<li>
-				<a href="javascript: void(0);" data-theme="style4" aria-label="Green theme">
-					<span style="background: #21825C;"></span>
-					<span style="background: #A4D792;"></span>
-					<span style="background: #f2f2f2;"></span>
-				</a>
-			</li>
-			
-		</ul>
-	</div> -->
-	<!-- End demo purposes only -->
 
 	
 	<!-- jQuery -->
@@ -742,24 +566,6 @@
 	<script src="js/magnific-popup-options.js"></script>
 	<!-- Google Map -->
 
-	<!-- For demo purposes only styleswitcher ( You may delete this anytime ) -->
-	<script src="js/jquery.style.switcher.js"></script>
-	<script>
-		$(function(){
-			$('#colour-variations ul').styleSwitcher({
-				defaultThemeId: 'theme-switch',
-				hasPreview: false,
-				cookie: {
-		          	expires: 30,
-		          	isManagingLoad: true
-		      	}
-			});	
-			$('.option-toggle').click(function() {
-				$('#colour-variations').toggleClass('sleep');
-			});
-		});
-	</script>
-	<!-- End demo purposes only -->
 
 	<!-- Main JS (Do not remove) -->
 	<script src="js/main.js"></script>

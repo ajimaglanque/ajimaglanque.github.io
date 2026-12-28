@@ -43,6 +43,9 @@
       type="font/woff2"
       crossorigin
     />
+    <!-- The banner background is the largest paint; fetch it before main.css
+         is parsed instead of after. -->
+    <link rel="preload" href="images/banner.webp" as="image" fetchpriority="high" />
     <link rel="stylesheet" href="assets/css/main.css" />
     <!-- Font Awesome only draws below-the-fold icons, so it loads without
          blocking the first paint. -->
