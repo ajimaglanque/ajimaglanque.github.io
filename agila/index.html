@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
-<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
-<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if lt IE 7]>      <html lang="en" class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html lang="en" class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html lang="en" class="no-js lt-ie9"> <![endif]-->
 <!--[if gt IE 8]><!-->
-<html class="no-js">
+<html lang="en" class="no-js">
   <!--<![endif]-->
   <head>
     <meta charset="utf-8" />
@@ -34,17 +34,17 @@
     <meta property="og:title" content="aji" />
     <meta
       property="og:image"
-      content="http://agila.upm.edu.ph/~sgmaglanque/favi.png"
+      content="https://ajimaglanque.github.io/agila/og-image.jpg"
     />
-    <meta property="og:url" content="http://agila.upm.edu.ph/~sgmaglanque" />
+    <meta property="og:url" content="https://ajimaglanque.github.io/agila/" />
     <meta property="og:site_name" content="aji" />
     <meta property="og:description" content="just a regular person" />
     <meta name="twitter:title" content="aji" />
     <meta
       name="twitter:image"
-      content="http://agila.upm.edu.ph/~sgmaglanque/favi.png"
+      content="https://ajimaglanque.github.io/agila/og-image.jpg"
     />
-    <meta name="twitter:url" content="http://agila.upm.edu.ph/~sgmaglanque" />
+    <meta name="twitter:url" content="https://ajimaglanque.github.io/agila/" />
     <meta name="twitter:card" content="summary" />
 
     <!-- Place favicon.ico and apple-touch-icon.png in the root directory -->
@@ -52,7 +52,7 @@
 
     <!-- Google Webfonts -->
     <link
-      href="http://fonts.googleapis.com/css?family=Roboto:400,300,100,500"
+      href="https://fonts.googleapis.com/css?family=Roboto:400,300,100,500&display=swap"
       rel="stylesheet"
       type="text/css"
     />
@@ -71,16 +71,22 @@
     <!--[if lt IE 9]>
       <script src="js/respond.min.js"></script>
     <![endif]-->
+    <!-- Darker credit-line colours so the text meets the 4.5:1 contrast
+         minimum on white. -->
+    <style>
+      .fh5co-copyright small { color: #767676; }
+      .fh5co-copyright small a { color: #0b66c3; }
+    </style>
   </head>
   <body>
     <div
       id="fh5co-portrait"
-      style="background-image: url(images/twtsmall.png)"
+      style="background-image: url(images/twtsmall.webp)"
       data-minheight="500"
     >
       <div id="fh5co-toggle" class="js-fh5co-toggle to-animate-single">
         <a href="#fh5co-bio" class="fh5co-active"
-          ><i class="icon-align-right"></i
+           aria-label="Show bio"><i class="icon-align-right"></i
         ></a>
       </div>
       <div id="fh5co-intro">
@@ -90,8 +96,8 @@
         </h1>
         <p class="to-animate">
           just a regular person trying to live life to the fullest. :)<br />check
-          out my wishlist
-          <a href="/wishlist/" class="to-animate">here</a>!<br />for other
+          out
+          <a href="/wishlist/" class="to-animate">my wishlist</a>!<br />for other
           concerns, contact:
           <a href="mailto:aji.maglanque@gmail.com" class="to-animate"
             >aji.maglanque@gmail.com</a
@@ -103,6 +109,7 @@
           <li>
             <a
               href="https://twitter.com/ajimaglanque"
+              aria-label="Twitter"
               class="to-animate"
               target="_blank"
               ><i class="icon-twitter-with-circle"></i
@@ -113,7 +120,7 @@
               href="https://fb.com/ajimaglanque"
               class="to-animate"
               target="_blank"
-              ><i class="icon-facebook-with-circle"></i
+               aria-label="Facebook"><i class="icon-facebook-with-circle"></i
             ></a>
           </li>
           <li>
@@ -121,7 +128,7 @@
               href="https://youtube.com/user/sarahmaglanque"
               class="to-animate"
               target="_blank"
-              ><i class="icon-youtube-with-circle"></i
+               aria-label="YouTube"><i class="icon-youtube-with-circle"></i
             ></a>
           </li>
           <!--li><a href="https://.tumblr.com" class="to-animate" target="_blank"><i class="icon-tumblr-with-circle"></i></a></li-->
@@ -130,7 +137,7 @@
               href="https://soundcloud.com/ajimaglanque"
               class="to-animate"
               target="_blank"
-              ><i class="icon-soundcloud"></i
+               aria-label="SoundCloud"><i class="icon-soundcloud"></i
             ></a>
           </li>
         </ul>
@@ -139,9 +146,9 @@
     </div>
     <div id="fh5co-bio">
       <div id="fh5co-bio-inner">
-        <center><img src="favismall.png" width="180" height="180" /></center>
+        <center><img src="favismall.webp" width="180" height="180" alt="aji" /></center>
         <!--p class="to-animate"-->
-        <div id="side" class="to-animate">
+        <div id="side" class="to-animate" role="list">
           <li></li>
           <li><b>Name:</b> Aji</li>
           <!--NAME-->

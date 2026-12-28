@@ -1,9 +1,9 @@
 
 <!DOCTYPE html>
-<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
-<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
-<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
-<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+<!--[if lt IE 7]>      <html lang="en" class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html lang="en" class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html lang="en" class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html lang="en" class="no-js"> <!--<![endif]-->
 	<head>
 	<meta charset="utf-8">
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -190,6 +190,17 @@
 	<script src="js/respond.min.js"></script>
 	<![endif]-->
 
+	<!-- Darker shades of the template colours so text meets the 4.5:1
+	     contrast minimum on white (the sticky header and the footer). -->
+	<style>
+		#fh5co-header.navbar-fixed-top .navbar-brand { color: #1a8565; }
+		/* On small screens the header is always white (template rule uses !important). */
+		@media screen and (max-width: 768px) {
+			#fh5co-header .navbar-brand { color: #1a8565 !important; }
+		}
+		#footer p { color: #767676; }
+		#footer p a { color: #1a8565; }
+	</style>
 	</head>
 	<body>
 	<header role="banner" id="fh5co-header">
@@ -198,7 +209,7 @@
 			    <nav class="navbar navbar-default">
 		        <div class="navbar-header">
 		        	<!-- Mobile Toggle Menu Button -->
-					<a href="#" class="js-fh5co-nav-toggle fh5co-nav-toggle" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar"><i></i></a>
+					<a href="#" class="js-fh5co-nav-toggle fh5co-nav-toggle" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar" aria-label="Toggle navigation"><i></i></a>
 		         <a class="navbar-brand" href="/">Awana Philippines</a> 
 		        </div>
 		        <div id="navbar" class="navbar-collapse collapse">
@@ -271,7 +282,7 @@
 			<div class="row watch-video text-center to-animate">
 				<span>Watch the video</span>
 
-				<a href="https://www.youtube.com/embed/v=y-Q9znYuips" class="popup-youtube btn-video"><i class="icon-play2"></i></a>
+				<a href="https://www.youtube.com/embed/v=y-Q9znYuips" class="popup-youtube btn-video" aria-label="Play video"><i class="icon-play2"></i></a>
 			</div>
 		</div>
 	</section>
@@ -353,8 +364,8 @@
 				<div class="clearfix visible-sm-block"></div>
 
 				<div class="col-md-4 col-sm-6 col-xxs-12">
-					<a href="images/lgs.png" class="fh5co-project-item image-popup to-animate">
-						<img src="images/lgs.png" alt="Image" class="img-responsive">
+					<a href="images/lgs.webp" class="fh5co-project-item image-popup to-animate">
+						<img src="images/lgs.webp" alt="Image" class="img-responsive">
 						<div class="fh5co-text">
 						<h2>Living God's Story</h2>
 						<span>Web</span>
@@ -512,9 +523,9 @@
 						<span class="fh5co-position">Web Designer</span>
 						<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts</p>
 						<ul class="social social-circle">
-							<li><a href="#"><i class="icon-twitter"></i></a></li>
-							<li><a href="#"><i class="icon-facebook"></i></a></li>
-							<li><a href="#"><i class="icon-dribbble"></i></a></li>
+							<li><a href="#" aria-label="Twitter"><i class="icon-twitter"></i></a></li>
+							<li><a href="#" aria-label="Facebook"><i class="icon-facebook"></i></a></li>
+							<li><a href="#" aria-label="Dribbble"><i class="icon-dribbble"></i></a></li>
 						</ul>
 					</div>
 				</div>
@@ -525,9 +536,9 @@
 						<span class="fh5co-position">Web Developer</span>
 						<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts</p>
 						<ul class="social social-circle">
-							<li><a href="#"><i class="icon-twitter"></i></a></li>
-							<li><a href="#"><i class="icon-facebook"></i></a></li>
-							<li><a href="#"><i class="icon-github"></i></a></li>
+							<li><a href="#" aria-label="Twitter"><i class="icon-twitter"></i></a></li>
+							<li><a href="#" aria-label="Facebook"><i class="icon-facebook"></i></a></li>
+							<li><a href="#" aria-label="GitHub"><i class="icon-github"></i></a></li>
 						</ul>
 					</div>
 				</div>
@@ -538,9 +549,9 @@
 						<span class="fh5co-position">Web Designer</span>
 						<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts</p>
 						<ul class="social social-circle">
-							<li><a href="#"><i class="icon-twitter"></i></a></li>
-							<li><a href="#"><i class="icon-facebook"></i></a></li>
-							<li><a href="#"><i class="icon-dribbble"></i></a></li>
+							<li><a href="#" aria-label="Twitter"><i class="icon-twitter"></i></a></li>
+							<li><a href="#" aria-label="Facebook"><i class="icon-facebook"></i></a></li>
+							<li><a href="#" aria-label="Dribbble"><i class="icon-dribbble"></i></a></li>
 						</ul>
 					</div>
 				</div>
@@ -641,12 +652,19 @@
 
 			</div>
 		</div>
-		<div id="map" class="to-animate"></div>
+		<!-- Google Maps embed (no API key needed). Loads only when scrolled into view. -->
+		<div id="map" class="to-animate">
+			<iframe
+				title="Map: Awana Organization Philippines, Inc., 6134-A Osias, Poblacion, Makati"
+				src="https://maps.google.com/maps?cid=17533120817500833484&amp;z=17&amp;output=embed"
+				width="100%" height="100%" style="border: 0; display: block;"
+				loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+		</div>
 	</section>
 	
 	
 	<footer id="footer" role="contentinfo">
-		<a href="#" class="gotop js-gotop"><i class="icon-arrow-up2"></i></a>
+		<a href="#" class="gotop js-gotop" aria-label="Back to top"><i class="icon-arrow-up2"></i></a>
 		<div class="container">
 			<div class="">
 				<div class="col-md-12 text-center">
@@ -657,9 +675,9 @@
 			<div class="row">
 				<div class="col-md-12 text-center">
 					<ul class="social social-circle">
-						<li><a href="#"><i class="icon-twitter"></i></a></li>
-						<li><a href="#"><i class="icon-facebook"></i></a></li>
-						<li><a href="#"><i class="icon-youtube"></i></a></li>
+						<li><a href="#" aria-label="Twitter"><i class="icon-twitter"></i></a></li>
+						<li><a href="#" aria-label="Facebook"><i class="icon-facebook"></i></a></li>
+						<li><a href="#" aria-label="YouTube"><i class="icon-youtube"></i></a></li>
 					</ul>
 				</div>
 			</div>
@@ -669,32 +687,32 @@
 	
 	<!-- For demo purposes Only ( You may delete this anytime :-) -->
 	<!-- <div id="colour-variations">
-		<a class="option-toggle"><i class="icon-gear"></i></a>
+		<a class="option-toggle" aria-label="Colour theme options"><i class="icon-gear"></i></a>
 		<h3>Preset Colors</h3>
 		<ul>
 			<li>
-				<a href="javascript: void(0);" data-theme="style">
+				<a href="javascript: void(0);" data-theme="style" aria-label="Blue theme">
 					<span style="background: #3f95ea;"></span>
 					<span style="background: #52d3aa;"></span>
 					<span style="background: #f2f2f2;"></span>
 				</a>
 			</li>
 			<li>
-				<a href="javascript: void(0);" data-theme="style2">
+				<a href="javascript: void(0);" data-theme="style2" aria-label="Teal theme">
 					<span style="background: #329998;"></span>
 					<span style="background: #6cc99c;"></span>
 					<span style="background: #f2f2f2;"></span>
 				</a>
 			</li>
 			<li>
-				<a href="javascript: void(0);" data-theme="style3">
+				<a href="javascript: void(0);" data-theme="style3" aria-label="Plum theme">
 					<span style="background: #9f466e;"></span>
 					<span style="background: #c24d67;"></span>
 					<span style="background: #f2f2f2;"></span>
 				</a>
 			</li>
 			<li>
-				<a href="javascript: void(0);" data-theme="style4">
+				<a href="javascript: void(0);" data-theme="style4" aria-label="Green theme">
 					<span style="background: #21825C;"></span>
 					<span style="background: #A4D792;"></span>
 					<span style="background: #f2f2f2;"></span>
@@ -722,8 +740,6 @@
 	<script src="js/jquery.magnific-popup.min.js"></script>
 	<script src="js/magnific-popup-options.js"></script>
 	<!-- Google Map -->
-	<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCefOgb1ZWqYtj7raVSmN4PL2WkTrc-KyA&sensor=false"></script>
-	<script src="js/google_map.js"></script>
 
 	<!-- For demo purposes only styleswitcher ( You may delete this anytime ) -->
 	<script src="js/jquery.style.switcher.js"></script>

@@ -27,21 +27,27 @@
         may you keep on blessing others with the life God has given you
       </p>
 
-      <!-- EDIT ME: paste your playlist's ID below (open the playlist in
-           Spotify → Share → Copy link to playlist, then take the part
-           after "/playlist/" and before any "?" from the URL). See
-           hannah/REVEAL-GUIDE.md for the full walkthrough. -->
-      <div class="spotify-embed">
-        <iframe
-          title="Spotify playlist"
-          style="border-radius: 12px"
-          src="https://open.spotify.com/embed/playlist/4wiYG1ZRBly4be9zac02Hj?utm_source=generator&theme=0"
-          width="100%"
-          height="152"
-          frameborder="0"
-          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-          loading="lazy"
-        ></iframe>
+      <!-- EDIT ME: paste your playlist's ID into BOTH URLs below (open the
+           playlist in Spotify → Share → Copy link to playlist, then take
+           the part after "/playlist/" and before any "?" from the URL).
+           See hannah/REVEAL-GUIDE.md for the full walkthrough.
+
+           The Spotify player only loads when the button is pressed
+           (js/spotify-embed.js), so the page itself stays fast and sets
+           no third-party cookies until someone chooses to listen. -->
+      <div
+        class="spotify-embed"
+        data-embed-src="https://open.spotify.com/embed/playlist/4wiYG1ZRBly4be9zac02Hj?utm_source=generator&theme=0&autoplay=1"
+      >
+        <a
+          class="spotify-load"
+          href="https://open.spotify.com/playlist/4wiYG1ZRBly4be9zac02Hj"
+          target="_blank"
+          rel="noopener"
+        >
+          <span class="spotify-load-icon" aria-hidden="true">&#9654;</span>
+          <span>play the playlist</span>
+        </a>
       </div>
 
       <!-- The cards below are a FALLBACK only. If js/testimonials.js
@@ -218,5 +224,6 @@
 
     <script src="js/testimonials.js"></script>
     <script src="js/marquee-touch.js"></script>
+    <script src="js/spotify-embed.js"></script>
   </body>
 </html>
