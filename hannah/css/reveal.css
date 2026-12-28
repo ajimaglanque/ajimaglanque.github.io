@@ -224,6 +224,26 @@ body {
   border-radius: 12px;
   padding: 24px;
   text-align: left;
+  /* Fixed height so the placeholder cards and the real ones fetched
+     later by testimonials.js take up the same space. Without it the
+     rows grew when the sheet loaded, pushing everything below down
+     (a layout shift). Long answers scroll inside their own card. */
+  height: 360px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.25) transparent;
+  display: flex;
+  flex-direction: column;
+}
+
+.quote-card > * {
+  flex-shrink: 0;
+}
+
+.quote-card:focus-visible {
+  outline: 2px solid #ffa075;
+  outline-offset: -2px;
 }
 
 .quote-qa {
@@ -251,7 +271,9 @@ body {
 }
 
 .quote-author {
-  margin-top: 20px;
+  /* Pinned to the bottom of the fixed-height card. */
+  margin-top: auto;
+  padding-top: 4px;
   display: flex;
   align-items: center;
   gap: 12px;

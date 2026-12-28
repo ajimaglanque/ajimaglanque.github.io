@@ -93,9 +93,14 @@
     );
   }
 
-  function cardHtml(item, index) {
+  // Real cards get tabindex="0" so keyboard users can scroll a long
+  // answer inside its fixed-height card. The aria-hidden duplicates
+  // (only there for the seamless loop) are inert and stay unfocusable.
+  function cardHtml(item, index, focusable) {
     return (
-      '<li class="quote-card">' +
+      '<li class="quote-card"' +
+      (focusable ? ' tabindex="0"' : "") +
+      ">" +
       qaHtml(questionLabels.question1, item.question1) +
       qaHtml(questionLabels.question2, item.question2) +
       '<div class="quote-author">' +
@@ -149,9 +154,16 @@
     if (lastRendered[trackId] === signature) return; // no real change
     lastRendered[trackId] = signature;
 
-    var html = padded.map(cardHtml).join("");
-    track.innerHTML = html;
-    dupTrack.innerHTML = html;
+    track.innerHTML = padded
+      .map(function (item, i) {
+        return cardHtml(item, i, true);
+      })
+      .join("");
+    dupTrack.innerHTML = padded
+      .map(function (item, i) {
+        return cardHtml(item, i, false);
+      })
+      .join("");
     restartAnimation(track);
   }
 

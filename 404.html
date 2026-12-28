@@ -7,6 +7,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex" />
+    <meta name="description" content="this page doesn't exist. head back to aji's homepage or portfolio." />
     <link rel="icon" type="image/png" href="/assets/css/images/favicon-48.png" />
     <style>
       @font-face {
@@ -28,7 +29,9 @@
       }
       body {
         align-items: center;
-        background: #1dafb6;
+        /* Darker than the homepage teal (#1dafb6) so white text clears
+           WCAG AA: 5.5:1 for headings/links, 4.75:1 for the 0.9 paragraph. */
+        background: #10757a;
         color: #fff;
         display: flex;
         font-family: "Source Sans Pro", sans-serif;
@@ -46,7 +49,7 @@
       p {
         font-size: 1.25em;
         margin: 0 0 1.5em;
-        opacity: 0.85;
+        opacity: 0.9;
       }
       a {
         border-bottom: dotted 1px;
